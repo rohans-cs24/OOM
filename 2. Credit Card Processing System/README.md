@@ -1,2 +1,2 @@
 # Class Diagram
-<img width="659" height="478" alt="image" src="https://github.com/user-attachments/assets/0549008c-1f16-4c12-965c-31b8ebaec27e" />
+<img width="637" height="465" alt="image" src="https://github.com/user-attachments/assets/b8b6e5a2-b527-48ed-a407-87c432ebba51" />
