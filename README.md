@@ -4,8 +4,19 @@
 
 ---
 
-<img width="763" height="618" alt="image" src="https://github.com/user-attachments/assets/368884cc-4e7a-49a2-a5e7-1d8b84a2151c" />
+# Class Diagrams
+<img width="678" height="714" alt="image" src="https://github.com/user-attachments/assets/d77e1c39-fd3a-4984-9241-4c569881eeed" />
 
 ---
+<img width="637" height="465" alt="image" src="https://github.com/user-attachments/assets/387611ec-7103-40eb-9164-ed223a856889" />
 
-<img width="191" height="158" alt="image" src="https://github.com/user-attachments/assets/5eeed1ee-1f73-478a-aebf-90e7d31361e1" />
+--
+<img width="702" height="539" alt="image" src="https://github.com/user-attachments/assets/f52f369f-a554-42d6-b6f5-9308d1801526" />
+
+---
+<img width="542" height="626" alt="image" src="https://github.com/user-attachments/assets/ec11dc87-1e39-4e84-b56c-cd6e8e985682" />
+
+---
+<img width="546" height="704" alt="image" src="https://github.com/user-attachments/assets/852b6997-86e9-4e39-9459-69bd5774f0ff" />
+
+---
