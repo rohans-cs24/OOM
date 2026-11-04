@@ -20,3 +20,17 @@
 <img width="546" height="704" alt="image" src="https://github.com/user-attachments/assets/852b6997-86e9-4e39-9459-69bd5774f0ff" />
 
 ---
+
+# State Diagrams
+<img width="854" height="770" alt="image" src="https://github.com/user-attachments/assets/63c79c19-c573-43b8-926a-2e5894410eab" />
+
+---
+<img width="878" height="636" alt="image" src="https://github.com/user-attachments/assets/842fe2b1-52f1-4dd0-8056-df2837adc1c9" />
+
+---
+<img width="791" height="673" alt="image" src="https://github.com/user-attachments/assets/b346a7de-ca2b-4820-b8b2-b1baf2173efd" />
+
+---
+<img width="1265" height="630" alt="image" src="https://github.com/user-attachments/assets/00815b12-bf5f-4554-b9bb-98ac9fea9641" />
+
+---
