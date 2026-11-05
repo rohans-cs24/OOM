@@ -3,6 +3,6 @@
 
 ---
 # State Diagram
-<img width="1434" height="706" alt="image" src="https://github.com/user-attachments/assets/a0769ed2-91f1-48f4-976d-7593f812fd42" />
+<img width="1301" height="658" alt="image" src="https://github.com/user-attachments/assets/fba160f8-9b09-4c6e-ad3b-c419c249003e" />
 
 ---
