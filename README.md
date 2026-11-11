@@ -38,3 +38,19 @@
 <img width="1238" height="614" alt="image" src="https://github.com/user-attachments/assets/650e40c5-0865-4127-ad89-2eadb01a36a1" />
 
 ---
+
+# Usecase Diagrams
+<img width="756" height="645" alt="image" src="https://github.com/user-attachments/assets/fb02f978-9d49-43bd-867f-3a3ecfc714ef" />
+
+---
+<img width="897" height="714" alt="image" src="https://github.com/user-attachments/assets/ca8100d8-8fc5-41f4-8f67-2704d8bd9841" />
+
+---
+
+---
+<img width="857" height="576" alt="image" src="https://github.com/user-attachments/assets/90e18d14-e5c7-4cf3-b2fc-58f0cd6c4bb0" />
+
+---
+<img width="852" height="860" alt="image" src="https://github.com/user-attachments/assets/93f1b76b-c4ce-4113-9407-f2cff75a92f7" />
+
+---
