@@ -4,3 +4,7 @@
 ---
 # State Diagram
 <img width="791" height="673" alt="image" src="https://github.com/user-attachments/assets/cf99c1dd-cc95-455d-b570-718e904104ec" />
+
+---
+# Usecase
+<img width="857" height="576" alt="image" src="https://github.com/user-attachments/assets/c73032e8-673a-40f9-9ccb-dd4277bf9b9f" />
