@@ -43,7 +43,7 @@
 <img width="678" height="488" alt="image" src="https://github.com/user-attachments/assets/5c1f7a6f-d0ff-4588-9d48-359434b28121" />
 
 ---
-<img width="897" height="714" alt="image" src="https://github.com/user-attachments/assets/ca8100d8-8fc5-41f4-8f67-2704d8bd9841" />
+<img width="840" height="553" alt="image" src="https://github.com/user-attachments/assets/ddb0c708-2c43-4c38-9112-258548639e2d" />
 
 ---
 <img width="792" height="706" alt="image" src="https://github.com/user-attachments/assets/ac163d48-bc43-4d87-a001-e49e07fa0967" />
