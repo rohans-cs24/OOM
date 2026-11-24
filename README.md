@@ -40,7 +40,7 @@
 ---
 
 # Usecase Diagrams
-<img width="756" height="645" alt="image" src="https://github.com/user-attachments/assets/fb02f978-9d49-43bd-867f-3a3ecfc714ef" />
+<img width="678" height="488" alt="image" src="https://github.com/user-attachments/assets/5c1f7a6f-d0ff-4588-9d48-359434b28121" />
 
 ---
 <img width="897" height="714" alt="image" src="https://github.com/user-attachments/assets/ca8100d8-8fc5-41f4-8f67-2704d8bd9841" />
