@@ -7,4 +7,4 @@
 
 ---
 # Use case
-<img width="897" height="714" alt="image" src="https://github.com/user-attachments/assets/d6d71ba3-0b56-4140-ab68-2522ba6c43c4" />
+<img width="840" height="553" alt="image" src="https://github.com/user-attachments/assets/50b339bc-7457-4dd3-b2c2-99e95f823b45" />
