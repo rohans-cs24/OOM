@@ -56,4 +56,7 @@
 
 ---
 # Sequence diagram
+<img width="832" height="899" alt="image" src="https://github.com/user-attachments/assets/91ce89fe-d63d-49f7-8259-79ad1f903a60" />
+
+---
 <img width="848" height="699" alt="image" src="https://github.com/user-attachments/assets/39a4887e-8956-444b-96d6-398496356846" />
