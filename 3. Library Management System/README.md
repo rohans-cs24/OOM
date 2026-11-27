@@ -9,3 +9,6 @@
 # Usecase 
 <img width="791" height="512" alt="image" src="https://github.com/user-attachments/assets/fa086243-5e96-4d5f-852a-c17653b26149" />
 
+---
+# Sequence
+<img width="1161" height="762" alt="image" src="https://github.com/user-attachments/assets/3b281326-f6cb-4fc2-bc74-283369ce10f8" />
