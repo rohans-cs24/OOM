@@ -8,3 +8,7 @@
 ---
 # Usecase
 <img width="737" height="490" alt="image" src="https://github.com/user-attachments/assets/ad4c937f-7534-43ac-8448-124679f2b2a0" />
+
+---
+# Sequence
+<img width="1098" height="730" alt="image" src="https://github.com/user-attachments/assets/280905e4-232a-4cb1-8f9a-386d98906c02" />
