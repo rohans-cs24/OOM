@@ -56,16 +56,17 @@
 
 ---
 # Sequence diagram
-<img width="832" height="899" alt="image" src="https://github.com/user-attachments/assets/91ce89fe-d63d-49f7-8259-79ad1f903a60" />
+<img width="627" height="748" alt="image" src="https://github.com/user-attachments/assets/ac65af38-23e6-4dc7-8e1d-bb01a0d0e3c8" />
 
 ---
-<img width="1241" height="610" alt="image" src="https://github.com/user-attachments/assets/9bf9c4e3-ef12-4dfa-b477-4e9e92e114cd" />
+<img width="1078" height="732" alt="image" src="https://github.com/user-attachments/assets/695e5225-bf77-4698-9383-f5158bf702f7" />
 
 ---
-<img width="910" height="701" alt="image" src="https://github.com/user-attachments/assets/4735ce66-c6b4-472f-bccf-4cdcd1402fbd" />
+<img width="1161" height="762" alt="image" src="https://github.com/user-attachments/assets/665234b6-e041-4cc8-87de-3be6608436e5" />
 
 ---
-<img width="1089" height="727" alt="image" src="https://github.com/user-attachments/assets/fc32e469-53ee-4dfe-9f84-1cf340b0d692" />
+<img width="1098" height="730" alt="image" src="https://github.com/user-attachments/assets/9344c5d5-c3b7-4075-947e-a41306b83829" />
 
 ---
-<img width="848" height="699" alt="image" src="https://github.com/user-attachments/assets/39a4887e-8956-444b-96d6-398496356846" />
+<img width="917" height="738" alt="image" src="https://github.com/user-attachments/assets/225f2dfd-5b2a-4c3e-8b9a-97a29aace266" />
+
