@@ -12,3 +12,7 @@
 ---
 # Sequence
 <img width="917" height="738" alt="image" src="https://github.com/user-attachments/assets/2338663e-94a6-49c7-9c29-53a62652f75e" />
+
+---
+# Activity
+<img width="966" height="746" alt="image" src="https://github.com/user-attachments/assets/266261a4-c4ce-4ffc-87ef-5b9d561ca374" />
