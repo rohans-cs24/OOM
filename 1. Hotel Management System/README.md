@@ -15,4 +15,4 @@
 
 ---
 # Acitivity
-<img width="1033" height="710" alt="image" src="https://github.com/user-attachments/assets/7a93e204-5334-4f17-a2af-151e871307c1" />
+<img width="1033" height="710" alt="image" src="https://github.com/user-attachments/assets/cbbd438b-a303-489c-939f-29711c68dc73" />
